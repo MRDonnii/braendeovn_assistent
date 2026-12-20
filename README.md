@@ -1,8 +1,31 @@
+![Brændeovns- & Varmefordelings-Assistent logo](assets/logo.png)
+
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://hacs.xyz/)
+[![CI](https://img.shields.io/github/actions/workflow/status/MRDonnii/braendeovn_assistent/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/MRDonnii/braendeovn_assistent/actions/workflows/ci.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/MRDonnii/braendeovn_assistent?include_prereleases&style=for-the-badge)](https://github.com/MRDonnii/braendeovn_assistent/releases)
+[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Integration-18BCF2.svg?style=for-the-badge&logo=home-assistant&logoColor=white)](https://www.home-assistant.io/)
+
 # Brændeovns- & Varmefordelings-Assistent
 
-![Brændeovns- & Varmefordelings-Assistent](assets/braendeovn-assistent-banner.svg)
+**Brændeovns- & Varmefordelings-Assistent** er en produktionsklar Home Assistant-integration (HACS), der registrerer brændeovnens faser, giver besked når det er tid til nyt brænde, sænker rummets termostater sikkert og styrer varmefordeling/pejsetilstand.
 
-En generisk, produktionsklar Home Assistant HACS-integration, der automatisk registrerer brændeovnens faser, giver besked når det er tid til at lægge nyt brænde på, sænker rummets termostater sikkert (og gendanner dem igen bagefter) samt styrer varmefordeling eller ventilations-/pejsetilstand.
+---
+
+## Hvad gør den & hvad bruges den til?
+
+Når brændeovnen kører godt, ender man ofte enten med at glemme at lægge nyt brænde på før gløderne er døde — eller med at radiatorer og gulvvarme fortsætter med at varme for fuld kraft i samme rum.
+
+- **Læser ovnens 5 faser automatisk:** Skelner mellem `Slukket`, `Optænding`, `Brænder`, `Tid til brænde` og `Gløder` ud fra røg- eller rumtemperatur.
+- **Perfekt timing til nyt brænde:** Sender besked når glødelaget er ideelt til et nyt stykke brænde — giver renere forbrænding og mindre røg.
+- **Spar på den dyre varme:** Sænker automatisk termostater i brændeovnsrummet mens der fyres, gendanner dem sikkert bagefter, og kan starte varmefordeling/ventilations-pejsetilstand.
+- **Hvem er den til?** Alle med brændeovn eller pejs, der vil have mere varme ud af hvert stykke træ og færre fejlfyringer.
+
+## Tilhørende dashboard-kort
+
+Integrationen har sit eget skræddersyede Lovelace-kort i kortpakken **[MRDonnii/ha-smart-home-cards](https://github.com/MRDonnii/ha-smart-home-cards)** (installeres nemt via HACS):
+
+- **Dedikeret kort:** `custom:ha-braendeovn-assistent-card` — viser live-status, nøgletal og hurtige betjeningsknapper i et gennemført, mobilvenligt design.
+- **Samlet hus-overblik (`custom:ha-hus-helbred-card`):** Indgår også som en del af det samlede sundheds- og driftsoverblik i `ha-smart-home-cards`, så du kan se husets tilstand på ét kort.
 
 ---
 
