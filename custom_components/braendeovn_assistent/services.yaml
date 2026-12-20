@@ -1,0 +1,7 @@
+log_refuel:
+  name: Registrer nyt brænde
+  description: Registrerer at der er lagt nyt brænde på brændeovnen, starter eller forlænger sessionen og nulstiller indfyrings-påmindelsen.
+
+stop_session:
+  name: Afslut fyring
+  description: Afslutter den aktive fyringssession med det samme og gendanner eventuelle sænkede termostater og varmefordeling.

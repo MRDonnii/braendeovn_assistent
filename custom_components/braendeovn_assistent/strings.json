@@ -1,0 +1,142 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sensorer, termostater og varmefordeling",
+        "description": "Vælg mindst én temperatursensor (rum eller brændeovn/røgrør) samt eventuelle termostater og ventilations-/blæser-enhed.",
+        "data": {
+          "room_temp_entity": "Rumtemperatur-sensor",
+          "stove_temp_entity": "Brændeovns- / røgrørstemperatur-sensor (valgfri)",
+          "thermostat_entities": "Termostater i rummet (valgfri)",
+          "ventilation_entity": "Ventilation / varmefordeling (fan, switch eller select, valgfri)",
+          "ventilation_active_option": "Aktiv tilstand (kun ved select-entitet, f.eks. 15 min)",
+          "ventilation_restore_option": "Gendan tilstand (kun ved select-entitet, f.eks. Slukket)"
+        }
+      },
+      "thresholds": {
+        "title": "Tærskler og regulering",
+        "description": "Tilpas hvornår optænding, overtemperatur og genfyring detekteres.",
+        "data": {
+          "rise_rate_threshold": "Stigningsrate for optænding (°C/time)",
+          "overtemp_threshold": "Rumtemperatur for varmefordeling / termostat-sænkning (°C)",
+          "refuel_drop_c": "Temperaturfald fra top før genfyring (°C)",
+          "thermostat_setback_c": "Termostat-sænkning (°C)",
+          "stove_active_temp": "Aktiv grænse for ovntemperatur-sensor (°C)"
+        }
+      },
+      "notifications": {
+        "title": "Påmindelser og stille-timer",
+        "description": "Angiv notifikationstjenester (kommasepareret, f.eks. notify.mobile_app_telefon) og stille-timer.",
+        "data": {
+          "notify_services": "Notifikationstjenester (valgfri)",
+          "quiet_hours_start": "Stille-timer start",
+          "quiet_hours_end": "Stille-timer slut",
+          "reminder_cooldown_min": "Minimum pause mellem påmindelser (min)"
+        }
+      }
+    },
+    "error": {
+      "no_temp_sensor": "Vælg mindst én temperatursensor (rum eller brændeovn).",
+      "select_option_required": "Angiv en aktiv tilstand når ventilations-entiteten er en select-entitet."
+    },
+    "abort": {
+      "already_configured": "Brændeovns- & Varmefordelings-Assistent er allerede konfigureret."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Indstillinger for Brændeovns-Assistent",
+        "menu_options": {
+          "sensors": "Sensorer, termostater og varmefordeling",
+          "thresholds": "Tærskler og regulering",
+          "notifications": "Påmindelser og stille-timer"
+        }
+      },
+      "sensors": {
+        "title": "Sensorer, termostater og varmefordeling",
+        "data": {
+          "room_temp_entity": "Rumtemperatur-sensor",
+          "stove_temp_entity": "Brændeovns- / røgrørstemperatur-sensor (valgfri)",
+          "thermostat_entities": "Termostater i rummet (valgfri)",
+          "ventilation_entity": "Ventilation / varmefordeling (valgfri)",
+          "ventilation_active_option": "Aktiv tilstand (kun ved select-entitet)",
+          "ventilation_restore_option": "Gendan tilstand (kun ved select-entitet)"
+        }
+      },
+      "thresholds": {
+        "title": "Tærskler og regulering",
+        "data": {
+          "rise_rate_threshold": "Stigningsrate for optænding (°C/time)",
+          "overtemp_threshold": "Rumtemperatur for varmefordeling / termostat-sænkning (°C)",
+          "refuel_drop_c": "Temperaturfald fra top før genfyring (°C)",
+          "thermostat_setback_c": "Termostat-sænkning (°C)",
+          "stove_active_temp": "Aktiv grænse for ovntemperatur-sensor (°C)"
+        }
+      },
+      "notifications": {
+        "title": "Påmindelser og stille-timer",
+        "data": {
+          "notify_services": "Notifikationstjenester",
+          "quiet_hours_start": "Stille-timer start",
+          "quiet_hours_end": "Stille-timer slut",
+          "reminder_cooldown_min": "Minimum pause mellem påmindelser (min)"
+        }
+      }
+    },
+    "error": {
+      "no_temp_sensor": "Vælg mindst én temperatursensor (rum eller brændeovn).",
+      "select_option_required": "Angiv en aktiv tilstand når ventilations-entiteten er en select-entitet."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "tilstand": {
+        "name": "Tilstand",
+        "state": {
+          "off": "Slukket",
+          "lighting": "Optænding",
+          "burning": "Brænder",
+          "refuel": "Tid til brænde",
+          "cooling": "Afkøler"
+        }
+      },
+      "temperaturstigning": {
+        "name": "Temperaturstigning"
+      },
+      "top_temperatur": {
+        "name": "Top-temperatur"
+      },
+      "varighed": {
+        "name": "Varighed"
+      }
+    },
+    "binary_sensor": {
+      "aktiv": {
+        "name": "Aktiv"
+      },
+      "tid_til_braende": {
+        "name": "Tid til brænde"
+      },
+      "varmefordeling": {
+        "name": "Varmefordeling"
+      }
+    },
+    "switch": {
+      "auto_styring": {
+        "name": "Auto-styring"
+      },
+      "paamindelser": {
+        "name": "Påmindelser"
+      }
+    },
+    "button": {
+      "registrer_braende": {
+        "name": "Registrer brænde"
+      },
+      "afslut_fyring": {
+        "name": "Afslut fyring"
+      }
+    }
+  }
+}

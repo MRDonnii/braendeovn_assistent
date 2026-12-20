@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Brændeovns- og Varmefordelings-Assistent">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1210" />
+      <stop offset="55%" stop-color="#2b1912" />
+      <stop offset="100%" stop-color="#141821" />
+    </linearGradient>
+    <linearGradient id="flameOuter" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="60%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#facc15" />
+    </linearGradient>
+    <linearGradient id="flameInner" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fef08a" />
+    </linearGradient>
+    <linearGradient id="heatWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)" />
+
+  <!-- Subtle heat distribution arcs -->
+  <g fill="none" stroke="url(#heatWave)" stroke-width="3" opacity="0.35">
+    <path d="M 240 220 C 360 120, 520 120, 640 180" />
+    <path d="M 250 245 C 390 155, 560 155, 700 215" />
+    <path d="M 260 270 C 420 190, 600 190, 760 245" />
+  </g>
+
+  <!-- Stove & flame emblem -->
+  <g transform="translate(88, 62)">
+    <rect x="0" y="0" width="196" height="196" rx="36" fill="#231814" stroke="#f97316" stroke-opacity="0.45" stroke-width="2.5" />
+    <!-- Logs -->
+    <rect x="44" y="144" width="108" height="14" rx="7" fill="#7c2d12" transform="rotate(-7 98 151)" />
+    <rect x="44" y="144" width="108" height="14" rx="7" fill="#9a3412" transform="rotate(7 98 151)" />
+    <!-- Outer flame -->
+    <path d="M98 34 C122 64, 142 84, 142 114 C142 138, 122 154, 98 154 C74 154, 54 138, 54 114 C54 90, 70 72, 82 58 C80 72, 88 80, 96 72 C102 64, 94 48, 98 34 Z" fill="url(#flameOuter)" />
+    <!-- Inner flame -->
+    <path d="M98 78 C112 96, 120 108, 120 124 C120 138, 110 146, 98 146 C86 146, 76 138, 76 124 C76 108, 86 94, 98 78 Z" fill="url(#flameInner)" />
+  </g>
+
+  <!-- Title & subtitle -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="330" y="132" fill="#fff7ed" font-size="40" font-weight="700">Brændeovns- &amp; Varmefordelings-Assistent</text>
+    <text x="330" y="176" fill="#fed7aa" font-size="21" font-weight="400">Automatisk brændeovns-detektion, indfyrings-påmindelser, termostat-sænkning og varmefordeling</text>
+
+    <!-- Feature pills -->
+    <g transform="translate(330, 212)" font-size="15" font-weight="600">
+      <rect x="0" y="0" width="150" height="36" rx="18" fill="#ea580c" fill-opacity="0.22" stroke="#fb923c" stroke-opacity="0.55" />
+      <text x="75" y="23" text-anchor="middle" fill="#ffedd5">5 Faser</text>
+
+      <rect x="166" y="0" width="206" height="36" rx="18" fill="#ea580c" fill-opacity="0.22" stroke="#fb923c" stroke-opacity="0.55" />
+      <text x="269" y="23" text-anchor="middle" fill="#ffedd5">Sikker termostat-sænkning</text>
+
+      <rect x="388" y="0" width="188" height="36" rx="18" fill="#0284c7" fill-opacity="0.22" stroke="#38bdf8" stroke-opacity="0.55" />
+      <text x="482" y="23" text-anchor="middle" fill="#e0f2fe">Varmefordeling / HRV</text>
+
+      <rect x="592" y="0" width="194" height="36" rx="18" fill="#16a34a" fill-opacity="0.22" stroke="#4ade80" stroke-opacity="0.55" />
+      <text x="689" y="23" text-anchor="middle" fill="#dcfce7">Home Assistant HACS</text>
+    </g>
+  </g>
+</svg>

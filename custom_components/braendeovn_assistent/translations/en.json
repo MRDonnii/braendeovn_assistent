@@ -1,0 +1,142 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sensors, thermostats, and heat distribution",
+        "description": "Select at least one temperature sensor (room or stove/flue) and optional thermostats and ventilation/fan entity.",
+        "data": {
+          "room_temp_entity": "Room temperature sensor",
+          "stove_temp_entity": "Stove / flue temperature sensor (optional)",
+          "thermostat_entities": "Room thermostats (optional)",
+          "ventilation_entity": "Ventilation / heat distribution (fan, switch, or select, optional)",
+          "ventilation_active_option": "Active option (for select entity, e.g. 15 min)",
+          "ventilation_restore_option": "Restore option (for select entity, e.g. Off)"
+        }
+      },
+      "thresholds": {
+        "title": "Thresholds and control",
+        "description": "Configure detection and thermostat/ventilation thresholds.",
+        "data": {
+          "rise_rate_threshold": "Lighting rise rate (°C/hour)",
+          "overtemp_threshold": "Room temperature for heat distribution / thermostat setback (°C)",
+          "refuel_drop_c": "Temperature drop from peak before refuel reminder (°C)",
+          "thermostat_setback_c": "Thermostat setback (°C)",
+          "stove_active_temp": "Active threshold for stove temperature sensor (°C)"
+        }
+      },
+      "notifications": {
+        "title": "Reminders and quiet hours",
+        "description": "Specify notification services (comma-separated, e.g. notify.mobile_app_phone) and quiet hours.",
+        "data": {
+          "notify_services": "Notification services (optional)",
+          "quiet_hours_start": "Quiet hours start",
+          "quiet_hours_end": "Quiet hours end",
+          "reminder_cooldown_min": "Minimum cooldown between reminders (min)"
+        }
+      }
+    },
+    "error": {
+      "no_temp_sensor": "Select at least one temperature sensor (room or stove).",
+      "select_option_required": "Provide an active option when using a select entity for ventilation."
+    },
+    "abort": {
+      "already_configured": "Wood Stove & Heat Distribution Assistant is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Wood Stove Assistant Options",
+        "menu_options": {
+          "sensors": "Sensors, thermostats, and heat distribution",
+          "thresholds": "Thresholds and control",
+          "notifications": "Reminders and quiet hours"
+        }
+      },
+      "sensors": {
+        "title": "Sensors, thermostats, and heat distribution",
+        "data": {
+          "room_temp_entity": "Room temperature sensor",
+          "stove_temp_entity": "Stove / flue temperature sensor (optional)",
+          "thermostat_entities": "Room thermostats (optional)",
+          "ventilation_entity": "Ventilation / heat distribution (optional)",
+          "ventilation_active_option": "Active option (select entity only)",
+          "ventilation_restore_option": "Restore option (select entity only)"
+        }
+      },
+      "thresholds": {
+        "title": "Thresholds and control",
+        "data": {
+          "rise_rate_threshold": "Lighting rise rate (°C/hour)",
+          "overtemp_threshold": "Room temperature for heat distribution / thermostat setback (°C)",
+          "refuel_drop_c": "Temperature drop from peak before refuel reminder (°C)",
+          "thermostat_setback_c": "Thermostat setback (°C)",
+          "stove_active_temp": "Active threshold for stove temperature sensor (°C)"
+        }
+      },
+      "notifications": {
+        "title": "Reminders and quiet hours",
+        "data": {
+          "notify_services": "Notification services",
+          "quiet_hours_start": "Quiet hours start",
+          "quiet_hours_end": "Quiet hours end",
+          "reminder_cooldown_min": "Minimum cooldown between reminders (min)"
+        }
+      }
+    },
+    "error": {
+      "no_temp_sensor": "Select at least one temperature sensor (room or stove).",
+      "select_option_required": "Provide an active option when using a select entity for ventilation."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "tilstand": {
+        "name": "Phase",
+        "state": {
+          "off": "Off",
+          "lighting": "Lighting",
+          "burning": "Burning",
+          "refuel": "Time to refuel",
+          "cooling": "Cooling"
+        }
+      },
+      "temperaturstigning": {
+        "name": "Temperature rise rate"
+      },
+      "top_temperatur": {
+        "name": "Peak temperature"
+      },
+      "varighed": {
+        "name": "Duration"
+      }
+    },
+    "binary_sensor": {
+      "aktiv": {
+        "name": "Active"
+      },
+      "tid_til_braende": {
+        "name": "Time to refuel"
+      },
+      "varmefordeling": {
+        "name": "Heat distribution"
+      }
+    },
+    "switch": {
+      "auto_styring": {
+        "name": "Auto control"
+      },
+      "paamindelser": {
+        "name": "Reminders"
+      }
+    },
+    "button": {
+      "registrer_braende": {
+        "name": "Log firewood"
+      },
+      "afslut_fyring": {
+        "name": "Stop session"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "braendeovn_assistent",
+  "name": "Brændeovns- & Varmefordelings-Assistent",
+  "codeowners": [
+    "@MRDonnii"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/MRDonnii/braendeovn_assistent",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/MRDonnii/braendeovn_assistent/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0b1"
+}
